@@ -1,6 +1,6 @@
 {
-  "versionCode": 89,
-  "versionName": "6.18.0",
+  "versionCode": 90,
+  "versionName": "6.18.1",
   "apk": "https://raw.githubusercontent.com/sulasm/claude-tabs-releases/main/ClaudeTabs.apk",
-  "notes": "جديد: مزامنة التبويبات بين أجهزتك عبر Google Drive. فعّلها من القائمة ← «مزامنة التبويبات عبر Google Drive»، فتظهر المحادثات التي تفتحها على جهاز في الأجهزة الأخرى، وتُغلق التي تغلقها. تُحفظ القائمة في مجلد خاص بالتطبيق في Drive لا يراه غيره."
+  "notes": "إصلاح اختفاء صف الأزرار تحت حقل الكتابة (زر + واختيار النموذج والإرسال): كان التطبيق أحياناً يخفيه مع سطر «Claude is AI and can make mistakes» الذي يخفيه عادة."
 }
