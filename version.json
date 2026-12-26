@@ -1,6 +1,6 @@
 {
-  "versionCode": 96,
-  "versionName": "6.21.0",
+  "versionCode": 97,
+  "versionName": "6.21.1",
   "apk": "https://raw.githubusercontent.com/sulasm/claude-tabs-releases/main/ClaudeTabs.apk",
-  "notes": "جديد: Claude Duet داخل التطبيق — من قائمة التطبيق (ضغطة مطوّلة على ☰) أو من اختصار على أيقونة التطبيق، ويفتح في تبويب واحد يُعاد إليه بدل تكراره."
+  "notes": "جديد: «تحديث» في قائمة التبويب (ضغطة مطوّلة على التبويب) يعيد تحميل صفحته دون مغادرة التبويب الحالي. ومن 6.21.0: Claude Duet داخل التطبيق من قائمة التطبيق أو من اختصار على أيقونته."
 }
